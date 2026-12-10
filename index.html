@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nimal’s Café · Specialty Coffee &amp; Roastery</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E">
+  <style>
+    :root {
+      --espresso: #24160e;
+      --roast: #3b2417;
+      --mocha: #5c3a28;
+      --gold: #d4a13e;
+      --gold-bright: #f2c96d;
+      --cream: #faf6f0;
+      --latte: #efe5d5;
+      --ink: #1e130c;
+      --muted: #6c574b;
+      --card-bg: #ffffff;
+      --radius: 18px;
+      --shadow: 0 12px 32px rgba(36, 22, 14, 0.08);
+      --shadow-3d: 0 24px 48px rgba(36, 22, 14, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Sticky Glassmorphic Header */
+    header {
+      background: rgba(36, 22, 14, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--cream);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(212, 161, 62, 0.2);
+    }
+
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #a6761f);
+      color: var(--espresso);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 12px rgba(212, 161, 62, 0.35);
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 10px;
+      color: #eadfce;
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      background-color: var(--roast);
+      color: #fff;
+      transform: translateY(-1px);
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    nav a.nav-cta {
+      background: linear-gradient(135deg, var(--gold), #c28e2c);
+      color: var(--espresso);
+      font-weight: 700;
+    }
+
+    nav a.nav-cta:hover,
+    nav a.nav-cta:focus-visible {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--espresso);
+    }
+
+    /* 3D Ambient Hero */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(36, 22, 14, 0.88) 0%, rgba(59, 36, 23, 0.82) 100%),
+        url("assets/images/colombo.jpg") center / cover no-repeat;
+      color: var(--cream);
+      padding: 88px 20px 96px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 161, 62, 0.16), transparent 70%);
+      top: -160px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+      margin: 0 auto;
+      perspective: 900px;
+    }
+
+    .hero-emblem {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 20px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(212, 161, 62, 0.4);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      display: grid;
+      place-items: center;
+      font-size: 2.6rem;
+      animation: float3D 4s ease-in-out infinite;
+    }
+
+    @keyframes float3D {
+      0%, 100% {
+        transform: translateY(0) rotateX(0deg) rotateY(0deg);
+      }
+      50% {
+        transform: translateY(-12px) rotateX(8deg) rotateY(-8deg);
+      }
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: rgba(212, 161, 62, 0.15);
+      color: var(--gold-bright);
+      border: 1px solid rgba(212, 161, 62, 0.4);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: #dfd0be;
+      max-width: 580px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), #b88424);
+      color: var(--espresso);
+      font-weight: 800;
+      padding: 13px 26px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.98rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+      filter: brightness(1.06);
+      outline: 2px solid #fff;
+      outline-offset: 2px;
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--cream);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-ghost:hover,
+    .btn-ghost:focus-visible {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+
+    section {
+      margin-bottom: 72px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .section-title {
+      color: var(--espresso);
+      font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-top: 4px;
+      font-size: 0.98rem;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background-color: var(--latte);
+      color: var(--espresso);
+      border: 1px solid transparent;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn:focus-visible {
+      background-color: var(--roast);
+      color: #fff;
+      transform: translateY(-2px);
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .filter-btn.active {
+      background-color: var(--espresso);
+      color: var(--cream);
+    }
+
+    /* 3D Perspective Card Grid */
+    .card-grid {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      perspective: 1200px;
+    }
+
+    .card-3d {
+      position: relative;
+      background-color: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: var(--radius);
+      padding: 0;
+      flex: 1 1 290px;
+      box-shadow: var(--shadow);
+      transform-style: preserve-3d;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-media {
+      position: relative;
+      width: 100%;
+      height: 190px;
+      overflow: hidden;
+      background-color: var(--latte);
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-3d:hover .card-media img {
+      transform: scale(1.07);
+    }
+
+    .card-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .card-3d::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(212, 161, 62, 0.16), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .card-3d:hover::after {
+      opacity: 1;
+    }
+
+    .card-3d:hover,
+    .card-3d:focus-within {
+      box-shadow: var(--shadow-3d);
+      border-color: var(--gold);
+    }
+
+    .card-3d.hidden {
+      display: none;
+    }
+
+    .card-top {
+      transform: translateZ(18px);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--roast);
+      background-color: var(--latte);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .card-3d h3 {
+      color: var(--espresso);
+      font-size: 1.28rem;
+      margin-bottom: 6px;
+    }
+
+    .card-3d p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--latte);
+      transform: translateZ(14px);
+    }
+
+    .price {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--espresso);
+    }
+
+    .order-chip {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--espresso);
+      background-color: var(--latte);
+      padding: 6px 14px;
+      border-radius: 999px;
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+
+    .order-chip:hover,
+    .order-chip:focus-visible {
+      background-color: var(--gold);
+      transform: scale(1.05);
+      outline: 2px solid var(--espresso);
+      outline-offset: 2px;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--espresso);
+      color: #e6d9c7;
+      text-align: center;
+      padding: 36px 20px;
+      font-size: 0.92rem;
+    }
+
+    footer p + p {
+      margin-top: 6px;
+      color: #b49c85;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-wrap {
+        justify-content: center;
+      }
+      .hero {
+        padding: 56px 16px 64px;
+      }
+      .card-3d {
+        flex: 1 1 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+    /* Show the whole Iced Americano photo, without cropping or hover zoom */
+    .card-media img[src$="iced-americano.jpg"] { object-fit: contain; transform: none; }
+    .card-3d:hover .card-media img[src$="iced-americano.jpg"] { transform: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Nimal's Café Home">
+        <span class="brand-mark" aria-hidden="true"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" alt="" style="width:100%;height:100%;display:block"></span>
+        <span>Nimal’s Café</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#menu" data-haptic="10">Menu</a>
+        <a href="#roasteries" data-haptic="10">Roasteries</a>
+        <a href="game.html" data-haptic="12">Brew Game</a>
+        <a href="order-board.html" class="nav-cta" data-haptic="15">Order Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-emblem" aria-hidden="true"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" alt="" style="width:60px;height:60px"></div>
+      <div><span class="hero-pill">Small-Batch Sri Lankan Roastery</span></div>
+      <h1>Crafted in Small Batches. Poured Fresh.</h1>
+      <p>Single-origin hill-country espresso, artisan pastries, and live online ordering across Kandy, Colombo, and Galle.</p>
+      <div class="hero-actions">
+        <a class="btn" href="order-board.html" data-haptic="15">Order Online</a>
+        <a class="btn btn-ghost" href="#menu" data-haptic="10">Explore Menu</a>
+        <a class="btn btn-ghost" href="game.html" data-haptic="12">Play Bean Catcher</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="menu" class="reveal">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Signature Menu</h2>
+          <p class="section-subtitle">Select any item to pre-fill your order in seconds.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter menu by category">
+          <button class="filter-btn active" type="button" data-filter="all" data-haptic="10">All</button>
+          <button class="filter-btn" type="button" data-filter="espresso" data-haptic="10">Espresso</button>
+          <button class="filter-btn" type="button" data-filter="cold" data-haptic="10">Cold Brew</button>
+          <button class="filter-btn" type="button" data-filter="bakery" data-haptic="10">Bakery</button>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="card-3d" data-category="espresso">
+          <div class="card-media">
+            <img src="assets/images/latte.jpg" alt="Velvet Latte with latte art" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Espresso</span>
+              <h3>Velvet Latte</h3>
+              <p>Double-shot upland espresso folded into silky steamed milk with subtle caramel notes.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">Rs. 520</span>
+              <a class="order-chip" href="order-board.html?item=Latte" data-haptic="15">Order →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-3d" data-category="espresso">
+          <div class="card-media">
+            <img src="assets/images/cappuccino.jpg" alt="Classic Cappuccino with thick foam" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Espresso</span>
+              <h3>Classic Cappuccino</h3>
+              <p>Bold single-origin espresso crowned with dense, velvety microfoam.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">Rs. 480</span>
+              <a class="order-chip" href="order-board.html?item=Cappuccino" data-haptic="15">Order →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-3d" data-category="cold">
+          <div class="card-media">
+            <img src="assets/images/iced-americano.jpg" alt="Iced Americano over ice" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Cold Brew</span>
+              <h3>Iced Americano</h3>
+              <p>Crisp hill-country roast pulled over crystal ice for a clean, bright finish.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">Rs. 420</span>
+              <a class="order-chip" href="order-board.html?item=Iced%20Americano" data-haptic="15">Order →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-3d" data-category="bakery">
+          <div class="card-media">
+            <img src="assets/images/croissant.jpg" alt="Freshly baked Butter Croissant" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Bakery</span>
+              <h3>Butter Croissant</h3>
+              <p>27-layer laminated French-style pastry baked golden every morning at 6:00 AM.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">Rs. 390</span>
+              <a class="order-chip" href="order-board.html?item=Butter%20Croissant" data-haptic="15">Order →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-3d" data-category="bakery">
+          <div class="card-media">
+            <img src="assets/images/cinnamon-roll.jpg" alt="Warm Ceylon Cinnamon Roll" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Bakery</span>
+              <h3>Ceylon Cinnamon Roll</h3>
+              <p>Warm brioche spiral layered with true Ceylon cinnamon and light vanilla glaze.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">Rs. 450</span>
+              <a class="order-chip" href="order-board.html?item=Cinnamon%20Roll" data-haptic="15">Order →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="roasteries" class="reveal">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Three Roasteries</h2>
+          <p class="section-subtitle">Visit us in person or order ahead for counter pickup.</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="card-3d">
+          <div class="card-media">
+            <img src="assets/images/kandy.jpg" alt="Kandy Roastery interior" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Kandy</span>
+              <h3>Peradeniya Road</h3>
+              <p>Hillside veranda overlooking the valley. Quiet work tables, power outlets, and fiber Wi-Fi.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">7:00 AM – 8:00 PM</span>
+              <a class="order-chip" href="order-board.html?branch=Kandy" data-haptic="12">Pickup →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-3d">
+          <div class="card-media">
+            <img src="assets/images/colombo.jpg" alt="Colombo Espresso Bar" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Colombo</span>
+              <h3>Park Street Courtyard</h3>
+              <p>Fast-paced espresso bar designed for morning commuters and creative teams.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">7:00 AM – 9:00 PM</span>
+              <a class="order-chip" href="order-board.html?branch=Colombo" data-haptic="12">Pickup →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-3d">
+          <div class="card-media">
+            <img src="assets/images/galle.jpg" alt="Galle Fort Courtyard" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-tag">Galle</span>
+              <h3>Pedlar Street, Fort</h3>
+              <p>Breezy colonial courtyard serving cold brews and fresh pastries by the coast.</p>
+            </div>
+            <div class="card-foot">
+              <span class="price">8:00 AM – 8:00 PM</span>
+              <a class="order-chip" href="order-board.html?branch=Galle" data-haptic="12">Pickup →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nimal’s Café · Kandy · Colombo · Galle</p>
+    <p>Specialty Coffee &amp; Online Ordering</p>
+  </footer>
+
+  <script>
+    // Safe Haptic Feedback Helper
+    const FALLBACK_IMG = 'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E';
+    document.querySelectorAll('img').forEach((img) => {
+      img.addEventListener('error', () => {
+        if (img.src !== FALLBACK_IMG) img.src = FALLBACK_IMG;
+      }, { once: true });
+    });
+
+    function triggerHaptic(pattern) {
+      if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+        try {
+          navigator.vibrate(pattern);
+        } catch {
+          // Ignore on unsupported browsers
+        }
+      }
+    }
+
+    document.querySelectorAll('[data-haptic]').forEach((el) => {
+      el.addEventListener('click', () => {
+        const ms = Number(el.dataset.haptic) || 10;
+        triggerHaptic(ms);
+      });
+    });
+
+    // Menu Category Filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const menuCards = document.querySelectorAll('#menu .card-3d');
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach((btn) => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const selected = button.dataset.filter;
+        menuCards.forEach((card) => {
+          const matches = selected === 'all' || card.dataset.category === selected;
+          card.classList.toggle('hidden', !matches);
+        });
+      });
+    });
+
+    // 3D Tilt & Specular Sheen on Cards (respects reduced motion)
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReducedMotion) {
+      document.querySelectorAll('.card-3d').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const rotateY = ((x / rect.width) - 0.5) * 10;
+          const rotateX = ((y / rect.height) - 0.5) * -10;
+
+          card.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+          card.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-6px)`;
+        });
+
+        card.addEventListener('pointerleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    // Scroll Reveal
+    const revealSections = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      revealSections.forEach((section) => observer.observe(section));
+    } else {
+      revealSections.forEach((section) => section.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>

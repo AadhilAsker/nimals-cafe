@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Order Online · Nimal’s Café</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E">
+  <style>
+    :root {
+      --espresso: #24160e;
+      --roast: #3b2417;
+      --gold: #d4a13e;
+      --gold-bright: #f2c96d;
+      --cream: #faf6f0;
+      --latte: #efe5d5;
+      --ink: #1e130c;
+      --muted: #6c574b;
+      --card-bg: #ffffff;
+      --danger: #b42318;
+      --danger-bg: #fef3f2;
+      --new-bg: #fef0c7;
+      --new-ink: #93370d;
+      --prep-bg: #e0f2fe;
+      --prep-ink: #075985;
+      --ready-bg: #dcfce7;
+      --ready-ink: #166534;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(36, 22, 14, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      background: rgba(36, 22, 14, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--cream);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(212, 161, 62, 0.2);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #a6761f);
+      color: var(--espresso);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 10px;
+      color: #eadfce;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible,
+    nav a.active {
+      background-color: var(--roast);
+      color: #fff;
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .page-head {
+      margin-bottom: 24px;
+    }
+
+    .page-head h1 {
+      color: var(--espresso);
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
+      font-weight: 800;
+    }
+
+    .page-head p {
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      background-color: var(--latte);
+      color: var(--espresso);
+      border: 1px solid transparent;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+
+    .tab-btn:hover,
+    .tab-btn:focus-visible {
+      background-color: var(--roast);
+      color: #fff;
+      transform: translateY(-1px);
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .tab-btn.active {
+      background-color: var(--espresso);
+      color: var(--cream);
+      box-shadow: 0 6px 16px rgba(36, 22, 14, 0.2);
+    }
+
+    .panel {
+      display: none;
+      animation: fadeSlide 0.3s ease;
+    }
+
+    .panel.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Layout & Cards */
+    .grid-two {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      flex: 1 1 340px;
+    }
+
+    h2 {
+      color: var(--espresso);
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    /* Form */
+    .field {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: var(--espresso);
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #d6c8b8;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-family: inherit;
+      background-color: #fff;
+      color: var(--ink);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 161, 62, 0.25);
+    }
+
+    .item-preview {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background-color: var(--cream);
+      border: 1px solid var(--latte);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+    }
+
+    .item-preview img {
+      width: 68px;
+      height: 68px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background-color: var(--latte);
+      box-shadow: 0 4px 10px rgba(36, 22, 14, 0.1);
+    }
+
+    .item-preview-title {
+      font-weight: 800;
+      color: var(--espresso);
+      font-size: 0.98rem;
+    }
+
+    .item-preview-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .order-lead {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .order-thumb {
+      width: 54px;
+      height: 54px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background-color: var(--latte);
+      border: 1px solid var(--latte);
+    }
+
+    .price-preview {
+      background: linear-gradient(135deg, #faf6f0, #f3e7d5);
+      border: 1px solid #e3d3bc;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      color: var(--espresso);
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--gold), #b88424);
+      color: var(--espresso);
+      border: none;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(36, 22, 14, 0.18);
+      filter: brightness(1.05);
+      outline: 2px solid var(--espresso);
+      outline-offset: 2px;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .btn-sm {
+      padding: 7px 13px;
+      font-size: 0.85rem;
+      border-radius: 9px;
+    }
+
+    .btn-secondary {
+      background: var(--latte);
+      color: var(--espresso);
+    }
+
+    .btn-danger {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecdca;
+    }
+
+    .form-msg {
+      margin-top: 14px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .form-msg.error {
+      display: block;
+      background-color: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecdca;
+    }
+
+    .form-msg.success {
+      display: block;
+      background-color: var(--ready-bg);
+      color: var(--ready-ink);
+      border: 1px solid #bbf7d0;
+    }
+
+    /* Orders List */
+    .filter-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .filter-row select {
+      width: auto;
+      min-width: 160px;
+    }
+
+    .orders-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .order-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      box-shadow: 0 4px 14px rgba(36, 22, 14, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .order-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(36, 22, 14, 0.09);
+    }
+
+    .order-meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .status-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    .status-New {
+      background-color: var(--new-bg);
+      color: var(--new-ink);
+    }
+
+    .status-Preparing {
+      background-color: var(--prep-bg);
+      color: var(--prep-ink);
+    }
+
+    .status-Ready {
+      background-color: var(--ready-bg);
+      color: var(--ready-ink);
+    }
+
+    .order-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+      background-color: var(--cream);
+      border: 1px dashed #d6c8b8;
+      border-radius: 12px;
+    }
+
+    /* Analytics */
+    .totals-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .stat-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: 16px;
+      padding: 20px;
+      flex: 1 1 210px;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .stat-value {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--espresso);
+      margin-top: 4px;
+    }
+
+    .stat-sub {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .bar-track {
+      height: 7px;
+      background-color: var(--latte);
+      border-radius: 999px;
+      margin-top: 12px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--espresso));
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    /* Staff Sign-In Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 15, 10, 0.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.hidden {
+      display: none;
+    }
+
+    .modal-card {
+      background: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: var(--radius);
+      padding: 24px;
+      width: 100%;
+      max-width: 380px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.28);
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        justify-content: center;
+      }
+      .card {
+        padding: 18px 16px;
+        flex: 1 1 100%;
+      }
+      .order-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .order-actions {
+        width: 100%;
+      }
+      .filter-row select {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" alt="" style="width:100%;height:100%;display:block"></span>
+        <span>Nimal’s Café</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Menu &amp; Roasteries</a>
+        <a href="game.html">Brew Game</a>
+        <a href="order-board.html" class="active">Order Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px;">
+      <div>
+        <h1>Order Online</h1>
+        <p>Place a pickup order and track its live preparation status.</p>
+      </div>
+      <button id="staff-toggle-btn" class="btn btn-sm btn-secondary" type="button">Staff / Owner Portal</button>
+    </div>
+
+    <div id="staff-tabs" class="tabs" role="tablist" aria-label="Staff views" style="display:none;">
+      <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="customer">
+        Customer Orders
+      </button>
+      <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="kitchen">
+        Kitchen Queue (<span id="kitchen-count">0</span>)
+      </button>
+      <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="owner">
+        Branch Analytics
+      </button>
+    </div>
+
+    <!-- Customer View -->
+    <section id="panel-customer" class="panel active">
+      <div class="grid-two">
+        <div class="card">
+          <h2>New Pickup Order</h2>
+          <p class="subtitle">Menu prices are applied automatically.</p>
+
+          <form id="order-form" novalidate>
+            <div class="field">
+              <label for="customer-name">Your Name (1–40 characters)</label>
+              <input id="customer-name" type="text" maxlength="40" placeholder="e.g. Amaya" required>
+            </div>
+
+            <div class="field">
+              <label for="branch">Roastery Branch</label>
+              <select id="branch" required>
+                <option value="" disabled selected>Select a branch…</option>
+                <option value="Kandy">Kandy</option>
+                <option value="Colombo">Colombo</option>
+                <option value="Galle">Galle</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="item">Menu Item</label>
+              <select id="item" required>
+                <option value="" disabled selected>Select an item…</option>
+              </select>
+            </div>
+
+            <div id="item-preview" class="item-preview" aria-live="polite" style="display:none;">
+              <img id="preview-img" src="assets/images/latte.jpg" alt="Selected menu item">
+              <div>
+                <div class="item-preview-title" id="preview-title"></div>
+                <div class="item-preview-desc" id="preview-desc"></div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="quantity">Quantity (1–20)</label>
+              <input id="quantity" type="number" min="1" max="20" step="1" value="1" required>
+            </div>
+
+            <div class="field">
+              <label for="notes">Barista Note (optional)</label>
+              <input id="notes" type="text" maxlength="60" placeholder="e.g. Extra hot, less sugar">
+            </div>
+
+            <div class="price-preview">
+              <span>Order Total</span>
+              <span id="total-preview">Rs. 520</span>
+            </div>
+
+            <button class="btn btn-full" type="submit">Submit Order</button>
+            <div id="form-msg" class="form-msg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>Your Recent Orders</h2>
+          <p class="subtitle">Live status updates from the barista counter.</p>
+          <div id="customer-orders" class="orders-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kitchen View -->
+    <section id="panel-kitchen" class="panel">
+      <div class="card">
+        <h2>Kitchen Queue</h2>
+        <p class="subtitle">Advance active orders from <strong>New</strong> → <strong>Preparing</strong> → <strong>Ready</strong>.</p>
+
+        <div class="filter-row">
+          <select id="filter-branch" aria-label="Filter by branch">
+            <option value="all">All branches</option>
+            <option value="Kandy">Kandy</option>
+            <option value="Colombo">Colombo</option>
+            <option value="Galle">Galle</option>
+          </select>
+
+          <select id="filter-status" aria-label="Filter by status">
+            <option value="all">All statuses</option>
+            <option value="New">New</option>
+            <option value="Preparing">Preparing</option>
+            <option value="Ready">Ready</option>
+          </select>
+        </div>
+
+        <div id="kitchen-orders" class="orders-list"></div>
+      </div>
+    </section>
+
+    <!-- Owner Analytics -->
+    <section id="panel-owner" class="panel">
+      <div class="totals-row" id="owner-totals"></div>
+    </section>
+  </main>
+
+  <!-- Staff / Owner Sign-In Modal -->
+  <div id="staff-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="staff-modal-title">
+    <div class="modal-card">
+      <h2 id="staff-modal-title">Staff &amp; Owner Sign In</h2>
+      <form id="staff-login-form" novalidate>
+        <div class="field">
+          <label for="staff-user">Username</label>
+          <input id="staff-user" type="text" autocomplete="username" placeholder="Username" required>
+        </div>
+        <div class="field">
+          <label for="staff-pass">Password</label>
+          <input id="staff-pass" type="password" autocomplete="current-password" placeholder="••••••••" required>
+        </div>
+        <div id="staff-login-msg" class="form-msg" role="status" aria-live="polite"></div>
+        <div class="modal-actions">
+          <button class="btn" type="submit" style="flex:1;">Sign In</button>
+          <button id="staff-cancel-btn" class="btn btn-secondary" type="button">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const MENU = {
+      'Latte': {
+        price: 520,
+        desc: 'Double-shot upland espresso folded into silky steamed milk.',
+        img: 'assets/images/latte.jpg'
+      },
+      'Cappuccino': {
+        price: 480,
+        desc: 'Bold single-origin espresso crowned with dense microfoam.',
+        img: 'assets/images/cappuccino.jpg'
+      },
+      'Iced Americano': {
+        price: 420,
+        desc: 'Crisp hill-country roast pulled over crystal ice.',
+        img: 'assets/images/iced-americano.jpg'
+      },
+      'Butter Croissant': {
+        price: 390,
+        desc: '27-layer laminated French-style pastry baked golden.',
+        img: 'assets/images/croissant.jpg'
+      },
+      'Cinnamon Roll': {
+        price: 450,
+        desc: 'Warm brioche spiral with true Ceylon cinnamon.',
+        img: 'assets/images/cinnamon-roll.jpg'
+      }
+    };
+
+    const FALLBACK_IMG = 'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%20width%3D%2764%27%20height%3D%2764%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23d4a13e%27%2F%3E%3Cpath%20d%3D%27M15%2030h28v10a13%2013%200%200%201-13%2013h-2a13%2013%200%200%201-13-13z%27%20fill%3D%27%2324160e%27%2F%3E%3Cpath%20d%3D%27M43%2033h3a6.5%206.5%200%200%201%200%2013h-5%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%2F%3E%3Cpath%20d%3D%27M23%2024c-4-5%204-7%200-13M35%2024c-4-5%204-7%200-13%27%20fill%3D%27none%27%20stroke%3D%27%2324160e%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E';
+
+    const BRANCHES = ['Kandy', 'Colombo', 'Galle'];
+    const STORAGE_KEY = 'nimals_cafe_orders_v1';
+
+    function triggerHaptic(pattern) {
+      if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+        try {
+          navigator.vibrate(pattern);
+        } catch {
+          // Ignore on unsupported devices
+        }
+      }
+    }
+
+    function loadOrders() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch {
+        return [];
+      }
+    }
+
+    let orders = loadOrders();
+
+    function saveOrders() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(orders));
+      } catch {
+        // Ignore quota errors
+      }
+    }
+
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.panel');
+    const staffToggleBtn = document.getElementById('staff-toggle-btn');
+    const staffTabs = document.getElementById('staff-tabs');
+    const staffModal = document.getElementById('staff-modal');
+    const staffLoginForm = document.getElementById('staff-login-form');
+    const staffUserInput = document.getElementById('staff-user');
+    const staffPassInput = document.getElementById('staff-pass');
+    const staffLoginMsg = document.getElementById('staff-login-msg');
+    const staffCancelBtn = document.getElementById('staff-cancel-btn');
+
+    const STAFF_SESSION_KEY = 'nimals_staff_role';
+    const STAFF_ACCOUNTS = { staff: 'nimal1234', owner: 'nimal1234' };
+    let staffRole = sessionStorage.getItem(STAFF_SESSION_KEY) || '';
+
+    function applyStaffUI() {
+      if (staffRole) {
+        staffTabs.style.display = 'flex';
+        staffToggleBtn.textContent = `Sign Out (${staffRole})`;
+      } else {
+        staffTabs.style.display = 'none';
+        staffToggleBtn.textContent = 'Staff / Owner Portal';
+        tabButtons.forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        panels.forEach((p) => p.classList.remove('active'));
+        tabButtons[0].classList.add('active');
+        tabButtons[0].setAttribute('aria-selected', 'true');
+        document.getElementById('panel-customer').classList.add('active');
+      }
+    }
+
+    applyStaffUI();
+
+    staffToggleBtn.addEventListener('click', () => {
+      triggerHaptic(10);
+      if (staffRole) {
+        staffRole = '';
+        sessionStorage.removeItem(STAFF_SESSION_KEY);
+        applyStaffUI();
+        return;
+      }
+      staffLoginMsg.className = 'form-msg';
+      staffLoginForm.reset();
+      staffModal.classList.remove('hidden');
+      staffUserInput.focus();
+    });
+
+    staffCancelBtn.addEventListener('click', () => {
+      staffModal.classList.add('hidden');
+    });
+
+    staffModal.addEventListener('click', (e) => {
+      if (e.target === staffModal) staffModal.classList.add('hidden');
+    });
+
+    staffLoginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const user = staffUserInput.value.trim().toLowerCase();
+      const pass = staffPassInput.value;
+      if (STAFF_ACCOUNTS[user] && STAFF_ACCOUNTS[user] === pass) {
+        staffRole = user;
+        sessionStorage.setItem(STAFF_SESSION_KEY, user);
+        staffModal.classList.add('hidden');
+        applyStaffUI();
+        triggerHaptic([15, 25]);
+      } else {
+        triggerHaptic([30, 40, 30]);
+        staffLoginMsg.textContent = 'Invalid username or password.';
+        staffLoginMsg.className = 'form-msg error';
+      }
+    });
+    const orderForm = document.getElementById('order-form');
+    const customerInput = document.getElementById('customer-name');
+    const branchSelect = document.getElementById('branch');
+    const itemSelect = document.getElementById('item');
+    const qtyInput = document.getElementById('quantity');
+    const notesInput = document.getElementById('notes');
+    const totalPreview = document.getElementById('total-preview');
+    const formMsg = document.getElementById('form-msg');
+    const filterBranch = document.getElementById('filter-branch');
+    const filterStatus = document.getElementById('filter-status');
+
+    const itemPreviewBox = document.getElementById('item-preview');
+    const previewImg = document.getElementById('preview-img');
+    const previewTitle = document.getElementById('preview-title');
+    const previewDesc = document.getElementById('preview-desc');
+
+    previewImg.addEventListener('error', () => {
+      if (previewImg.src !== FALLBACK_IMG) previewImg.src = FALLBACK_IMG;
+    });
+
+    // Populate menu items
+    Object.entries(MENU).forEach(([name, data]) => {
+      const opt = document.createElement('option');
+      opt.value = name;
+      opt.textContent = `${name} — Rs. ${data.price}`;
+      itemSelect.appendChild(opt);
+    });
+
+    // Apply URL query parameters if linked from index.html
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const qItem = params.get('item');
+      const qBranch = params.get('branch');
+      if (qItem && Object.prototype.hasOwnProperty.call(MENU, qItem)) {
+        itemSelect.value = qItem;
+      }
+      if (qBranch && BRANCHES.includes(qBranch)) {
+        branchSelect.value = qBranch;
+      }
+    } catch {
+      // Ignore malformed URL params
+    }
+
+    function updatePricePreview() {
+      const entry = MENU[itemSelect.value];
+      const unitPrice = entry ? entry.price : 0;
+      const qty = Number(qtyInput.value);
+      const validQty = Number.isInteger(qty) && qty >= 1 && qty <= 20 ? qty : 0;
+      totalPreview.textContent = `Rs. ${(unitPrice * validQty).toLocaleString()}`;
+
+      if (entry) {
+        itemPreviewBox.style.display = 'flex';
+        previewImg.src = entry.img;
+        previewImg.alt = itemSelect.value;
+        previewTitle.textContent = `${itemSelect.value} · Rs. ${entry.price}`;
+        previewDesc.textContent = entry.desc;
+      } else {
+        itemPreviewBox.style.display = 'none';
+      }
+    }
+
+    function showFormMessage(text, type) {
+      formMsg.textContent = text;
+      formMsg.className = `form-msg ${type}`;
+    }
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        triggerHaptic(10);
+        tabButtons.forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        panels.forEach((p) => p.classList.remove('active'));
+
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById(`panel-${btn.dataset.tab}`).classList.add('active');
+      });
+    });
+
+    orderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const customer = customerInput.value.trim();
+      const branch = branchSelect.value;
+      const item = itemSelect.value;
+      const quantity = Number(qtyInput.value);
+      const notes = notesInput.value.trim();
+
+      if (customer.length < 1 || customer.length > 40) {
+        triggerHaptic([30, 40, 30]);
+        showFormMessage('Please enter your name (1 to 40 characters).', 'error');
+        customerInput.focus();
+        return;
+      }
+
+      if (!BRANCHES.includes(branch)) {
+        triggerHaptic([30, 40, 30]);
+        showFormMessage('Please select a valid branch.', 'error');
+        return;
+      }
+
+      if (!Object.prototype.hasOwnProperty.call(MENU, item)) {
+        triggerHaptic([30, 40, 30]);
+        showFormMessage('Please select an item from the menu.', 'error');
+        return;
+      }
+
+      if (!Number.isInteger(quantity) || quantity < 1 || quantity > 20) {
+        triggerHaptic([30, 40, 30]);
+        showFormMessage('Quantity must be a whole number from 1 to 20.', 'error');
+        qtyInput.focus();
+        return;
+      }
+
+      const unitPrice = MENU[item].price;
+      const newOrder = {
+        id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        customer,
+        branch,
+        item,
+        quantity,
+        unitPrice,
+        total: quantity * unitPrice,
+        notes,
+        status: 'New',
+        createdAt: new Date().toLocaleString([], {
+          day: '2-digit',
+          month: 'short',
+          hour: '2-digit',
+          minute: '2-digit'
+        })
+      };
+
+      orders.unshift(newOrder);
+      saveOrders();
+      renderAll();
+      triggerHaptic([15, 30, 20]);
+
+      orderForm.reset();
+      qtyInput.value = 1;
+      updatePricePreview();
+      showFormMessage(`Confirmed for ${customer}: ${quantity}× ${item} (Rs. ${newOrder.total.toLocaleString()}).`, 'success');
+    });
+
+    itemSelect.addEventListener('change', () => {
+      triggerHaptic(8);
+      updatePricePreview();
+    });
+    qtyInput.addEventListener('input', updatePricePreview);
+    filterBranch.addEventListener('change', renderKitchen);
+    filterStatus.addEventListener('change', renderKitchen);
+
+    function advanceStatus(orderId) {
+      const nextMap = { New: 'Preparing', Preparing: 'Ready' };
+      const order = orders.find((o) => o.id === orderId);
+      if (!order || !nextMap[order.status]) return;
+      order.status = nextMap[order.status];
+      saveOrders();
+      renderAll();
+      triggerHaptic(14);
+    }
+
+    function deleteOrder(orderId) {
+      orders = orders.filter((o) => o.id !== orderId);
+      saveOrders();
+      renderAll();
+      triggerHaptic([15, 25]);
+    }
+
+    function createOrderElement(order, showStaffControls) {
+      const wrapper = document.createElement('div');
+      wrapper.className = 'order-card';
+
+      const lead = document.createElement('div');
+      lead.className = 'order-lead';
+
+      const thumb = document.createElement('img');
+      thumb.className = 'order-thumb';
+      thumb.src = MENU[order.item] ? MENU[order.item].img : FALLBACK_IMG;
+      thumb.alt = order.item;
+      thumb.loading = 'lazy';
+      thumb.addEventListener('error', () => {
+        if (thumb.src !== FALLBACK_IMG) thumb.src = FALLBACK_IMG;
+      }, { once: true });
+
+      const info = document.createElement('div');
+      const title = document.createElement('div');
+
+      const pill = document.createElement('span');
+      pill.className = `status-pill status-${order.status}`;
+      pill.textContent = order.status;
+
+      const strong = document.createElement('strong');
+      strong.textContent = `${order.customer} · ${order.quantity}× ${order.item}`;
+
+      title.appendChild(pill);
+      title.appendChild(strong);
+
+      const meta = document.createElement('div');
+      meta.className = 'order-meta';
+      const noteText = order.notes ? ` · Note: ${order.notes}` : '';
+      meta.textContent = `${order.branch} · Rs. ${order.total.toLocaleString()} · ${order.createdAt}${noteText}`;
+
+      info.appendChild(title);
+      info.appendChild(meta);
+      lead.appendChild(thumb);
+      lead.appendChild(info);
+      wrapper.appendChild(lead);
+
+      if (showStaffControls) {
+        const actions = document.createElement('div');
+        actions.className = 'order-actions';
+
+        if (order.status === 'New') {
+          const prepBtn = document.createElement('button');
+          prepBtn.type = 'button';
+          prepBtn.className = 'btn btn-sm btn-secondary';
+          prepBtn.textContent = 'Start Preparing';
+          prepBtn.addEventListener('click', () => advanceStatus(order.id));
+          actions.appendChild(prepBtn);
+        } else if (order.status === 'Preparing') {
+          const readyBtn = document.createElement('button');
+          readyBtn.type = 'button';
+          readyBtn.className = 'btn btn-sm';
+          readyBtn.textContent = 'Mark Ready';
+          readyBtn.addEventListener('click', () => advanceStatus(order.id));
+          actions.appendChild(readyBtn);
+        }
+
+        const cancelBtn = document.createElement('button');
+        cancelBtn.type = 'button';
+        cancelBtn.className = 'btn btn-sm btn-danger';
+        cancelBtn.textContent = 'Cancel';
+        cancelBtn.addEventListener('click', () => deleteOrder(order.id));
+        actions.appendChild(cancelBtn);
+
+        wrapper.appendChild(actions);
+      }
+
+      return wrapper;
+    }
+
+    function renderCustomerOrders() {
+      const container = document.getElementById('customer-orders');
+      container.innerHTML = '';
+
+      if (orders.length === 0) {
+        container.innerHTML = '<div class="empty-state">No orders yet. Place your first order to see live status updates.</div>';
+        return;
+      }
+
+      orders.slice(0, 6).forEach((order) => {
+        container.appendChild(createOrderElement(order, false));
+      });
+    }
+
+    function renderKitchen() {
+      const container = document.getElementById('kitchen-orders');
+      container.innerHTML = '';
+
+      const bFilter = filterBranch.value;
+      const sFilter = filterStatus.value;
+
+      const filtered = orders.filter((o) => {
+        const matchBranch = bFilter === 'all' || o.branch === bFilter;
+        const matchStatus = sFilter === 'all' || o.status === sFilter;
+        return matchBranch && matchStatus;
+      });
+
+      document.getElementById('kitchen-count').textContent = orders.filter((o) => o.status !== 'Ready').length;
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="empty-state">No orders match the selected filter.</div>';
+        return;
+      }
+
+      filtered.forEach((order) => {
+        container.appendChild(createOrderElement(order, true));
+      });
+    }
+
+    function renderOwnerTotals() {
+      const container = document.getElementById('owner-totals');
+      container.innerHTML = '';
+
+      const totalSales = orders.reduce((sum, o) => sum + o.total, 0);
+      const totalCard = document.createElement('div');
+      totalCard.className = 'stat-card';
+      totalCard.innerHTML = `
+        <div class="stat-label">All Roasteries</div>
+        <div class="stat-value">Rs. ${totalSales.toLocaleString()}</div>
+        <div class="stat-sub">${orders.length} total order(s)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${orders.length ? 100 : 0}%"></div></div>
+      `;
+      container.appendChild(totalCard);
+
+      BRANCHES.forEach((branch) => {
+        const branchOrders = orders.filter((o) => o.branch === branch);
+        const branchSales = branchOrders.reduce((sum, o) => sum + o.total, 0);
+        const pct = totalSales > 0 ? Math.round((branchSales / totalSales) * 100) : 0;
+
+        const card = document.createElement('div');
+        card.className = 'stat-card';
+        card.innerHTML = `
+          <div class="stat-label">${branch}</div>
+          <div class="stat-value">Rs. ${branchSales.toLocaleString()}</div>
+          <div class="stat-sub">${branchOrders.length} order(s) · ${pct}% of revenue</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function renderAll() {
+      renderCustomerOrders();
+      renderKitchen();
+      renderOwnerTotals();
+    }
+
+    updatePricePreview();
+    renderAll();
+  </script>
+</body>
+</html>

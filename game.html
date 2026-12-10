@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Bean Catcher · Nimal’s Café</title>
+  <style>
+    :root {
+      --espresso: #24160e;
+      --roast: #3b2417;
+      --gold: #d4a13e;
+      --gold-bright: #f2c96d;
+      --cream: #faf6f0;
+      --latte: #efe5d5;
+      --ink: #1e130c;
+      --muted: #6c574b;
+      --card-bg: #ffffff;
+      --radius: 18px;
+      --shadow: 0 16px 36px rgba(36, 22, 14, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      background: rgba(36, 22, 14, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--cream);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(212, 161, 62, 0.2);
+    }
+
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #a6761f);
+      color: var(--espresso);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 10px;
+      color: #eadfce;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible,
+    nav a.active {
+      background-color: var(--roast);
+      color: #fff;
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+      text-align: center;
+    }
+
+    h1 {
+      color: var(--espresso);
+      font-size: clamp(1.8rem, 4vw, 2.3rem);
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 20px;
+      font-size: 0.96rem;
+    }
+
+    .hud {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .hud-box {
+      background-color: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: 12px;
+      padding: 10px 18px;
+      min-width: 118px;
+      box-shadow: 0 6px 16px rgba(36, 22, 14, 0.06);
+    }
+
+    .hud-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .hud-val {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--espresso);
+    }
+
+    .stage-wrap {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+      max-width: 480px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 3px solid var(--espresso);
+      background: radial-gradient(circle at 50% 25%, #fffdf8 0%, #f1e3cf 100%);
+      touch-action: none;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      cursor: ew-resize;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(24, 15, 10, 0.84);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: var(--cream);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 28px;
+      gap: 14px;
+    }
+
+    .overlay.hidden {
+      display: none;
+    }
+
+    .overlay h2 {
+      font-size: 1.75rem;
+      color: var(--gold-bright);
+    }
+
+    .overlay p {
+      max-width: 340px;
+      font-size: 0.96rem;
+      color: #eadfce;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--gold), #b88424);
+      color: var(--espresso);
+      border: none;
+      padding: 13px 26px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      outline: 2px solid #fff;
+      outline-offset: 2px;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .touch-controls {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .touch-btn {
+      background-color: var(--latte);
+      color: var(--espresso);
+      border: 1px solid #d6c8b8;
+      border-radius: 12px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+      touch-action: manipulation;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .touch-btn:active {
+      background-color: var(--gold);
+      transform: scale(0.96);
+    }
+
+    @media (max-width: 640px) {
+      .nav-wrap {
+        justify-content: center;
+      }
+      .hud-box {
+        min-width: 92px;
+        padding: 8px 12px;
+      }
+    }
+
+    .rules-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--latte);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-top: 24px;
+      text-align: left;
+      box-shadow: 0 8px 20px rgba(36, 22, 14, 0.06);
+    }
+
+    .rules-card h2 {
+      color: var(--espresso);
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .rules-card ul {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .rules-card li + li {
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">☕</span>
+        <span>Nimal’s Café</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Menu &amp; Roasteries</a>
+        <a href="game.html" class="active">Brew Game</a>
+        <a href="order-board.html">Order Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Bean Catcher</h1>
+    <p class="subtitle">Slide the cup with your mouse, finger, or Left / Right arrow keys.</p>
+
+    <div class="hud">
+      <div class="hud-box">
+        <div class="hud-label">Score</div>
+        <div class="hud-val" id="score-val">0</div>
+      </div>
+      <div class="hud-box">
+        <div class="hud-label">Lives</div>
+        <div class="hud-val" id="lives-val">❤️❤️❤️</div>
+      </div>
+      <div class="hud-box">
+        <div class="hud-label">Best</div>
+        <div class="hud-val" id="best-val">0</div>
+      </div>
+    </div>
+
+    <div class="stage-wrap">
+      <canvas id="game-canvas" width="480" height="520" aria-label="Bean Catcher game canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">Ready to Brew?</h2>
+        <p id="overlay-text">Catch roasted brown beans (+1). Avoid smoking burnt beans and don’t let good beans drop!</p>
+        <button id="start-btn" class="btn" type="button">Start Brewing</button>
+      </div>
+    </div>
+
+    <div class="touch-controls" aria-label="On-screen cup controls">
+      <button id="btn-left" class="touch-btn" type="button">◀ Left</button>
+      <button id="btn-right" class="touch-btn" type="button">Right ▶</button>
+    </div>
+
+    <section class="rules-card">
+      <h2>How to Play</h2>
+      <ul>
+        <li><strong>Controls:</strong> Mouse, touch drag, or Left / Right arrow keys.</li>
+        <li><strong>Roasted beans:</strong> +1 point each. Speed increases as your score climbs.</li>
+        <li><strong>Burnt beans (1 in 5):</strong> Costs 1 life if caught.</li>
+        <li><strong>Missed roasted beans:</strong> Costs 1 life if they hit the counter.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    const canvas = document.getElementById('game-canvas');
+    const ctx = canvas.getContext('2d');
+
+    const scoreEl = document.getElementById('score-val');
+    const livesEl = document.getElementById('lives-val');
+    const bestEl = document.getElementById('best-val');
+    const overlay = document.getElementById('overlay');
+    const overlayTitle = document.getElementById('overlay-title');
+    const overlayText = document.getElementById('overlay-text');
+    const startBtn = document.getElementById('start-btn');
+
+    const BEST_KEY = 'nimals_coffee_catch_best';
+    let bestScore = 0;
+    try {
+      bestScore = Number(localStorage.getItem(BEST_KEY) || 0) || 0;
+    } catch {
+      bestScore = 0;
+    }
+    bestEl.textContent = bestScore;
+
+    function triggerHaptic(pattern) {
+      if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+        try {
+          navigator.vibrate(pattern);
+        } catch {
+          // Ignore on unsupported devices
+        }
+      }
+    }
+
+    let score = 0;
+    let lives = 3;
+    let running = false;
+    let beans = [];
+    let popups = [];
+    let spawnTimer = 0;
+    let lastTime = 0;
+    const keys = { left: false, right: false };
+
+    const cup = {
+      width: 82,
+      height: 46,
+      x: canvas.width / 2 - 41,
+      y: canvas.height - 66,
+      speed: 400
+    };
+
+    function updateHud() {
+      scoreEl.textContent = score;
+      livesEl.textContent = lives > 0 ? '❤️'.repeat(lives) : '💔';
+      if (score > bestScore) {
+        bestScore = score;
+        bestEl.textContent = bestScore;
+        try {
+          localStorage.setItem(BEST_KEY, String(bestScore));
+        } catch {
+          // Ignore storage errors
+        }
+      }
+    }
+
+    function addPopup(x, y, text, color) {
+      popups.push({ x, y, text, color, life: 0.7 });
+    }
+
+    function spawnBean() {
+      const isBurnt = Math.random() < 0.2;
+      const baseSpeed = 155 + score * 6;
+      beans.push({
+        x: 28 + Math.random() * (canvas.width - 56),
+        y: -22,
+        radius: 14,
+        speed: baseSpeed + Math.random() * 45,
+        angle: (Math.random() - 0.5) * 0.6,
+        spin: (Math.random() - 0.5) * 2.2,
+        burnt: isBurnt
+      });
+    }
+
+    function startGame() {
+      triggerHaptic(15);
+      score = 0;
+      lives = 3;
+      beans = [];
+      popups = [];
+      spawnTimer = 0;
+      cup.x = canvas.width / 2 - cup.width / 2;
+      running = true;
+      overlay.classList.add('hidden');
+      updateHud();
+      lastTime = performance.now();
+      requestAnimationFrame(gameLoop);
+    }
+
+    function endGame() {
+      running = false;
+      triggerHaptic([40, 50, 60]);
+      overlayTitle.textContent = 'Shift Complete!';
+      overlayText.textContent = `Final score: ${score} · Device best: ${bestScore}`;
+      startBtn.textContent = 'Brew Again';
+      overlay.classList.remove('hidden');
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+        if (e.key === 'ArrowLeft') e.preventDefault();
+        keys.left = true;
+      }
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+        if (e.key === 'ArrowRight') e.preventDefault();
+        keys.right = true;
+      }
+    });
+
+    window.addEventListener('keyup', (e) => {
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = false;
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = false;
+    });
+
+    const btnLeft = document.getElementById('btn-left');
+    const btnRight = document.getElementById('btn-right');
+    btnLeft.addEventListener('pointerdown', () => { keys.left = true; triggerHaptic(8); });
+    btnLeft.addEventListener('pointerup', () => { keys.left = false; });
+    btnLeft.addEventListener('pointerleave', () => { keys.left = false; });
+    btnRight.addEventListener('pointerdown', () => { keys.right = true; triggerHaptic(8); });
+    btnRight.addEventListener('pointerup', () => { keys.right = false; });
+    btnRight.addEventListener('pointerleave', () => { keys.right = false; });
+
+    function moveCupToClientX(clientX) {
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const targetX = (clientX - rect.left) * scaleX - cup.width / 2;
+      cup.x = Math.max(10, Math.min(canvas.width - cup.width - 10, targetX));
+    }
+
+    canvas.addEventListener('mousemove', (e) => {
+      if (running) moveCupToClientX(e.clientX);
+    });
+
+    canvas.addEventListener('touchmove', (e) => {
+      if (running && e.touches[0]) {
+        e.preventDefault();
+        moveCupToClientX(e.touches[0].clientX);
+      }
+    }, { passive: false });
+
+    canvas.addEventListener('touchstart', (e) => {
+      if (running && e.touches[0]) {
+        moveCupToClientX(e.touches[0].clientX);
+      }
+    }, { passive: true });
+
+    startBtn.addEventListener('click', startGame);
+
+    function update(dt) {
+      if (keys.left) cup.x -= cup.speed * dt;
+      if (keys.right) cup.x += cup.speed * dt;
+      cup.x = Math.max(10, Math.min(canvas.width - cup.width - 10, cup.x));
+
+      const spawnInterval = Math.max(0.36, 0.95 - score * 0.015);
+      spawnTimer += dt;
+      if (spawnTimer >= spawnInterval) {
+        spawnBean();
+        spawnTimer = 0;
+      }
+
+      for (let i = popups.length - 1; i >= 0; i--) {
+        popups[i].y -= 42 * dt;
+        popups[i].life -= dt;
+        if (popups[i].life <= 0) popups.splice(i, 1);
+      }
+
+      for (let i = beans.length - 1; i >= 0; i--) {
+        const b = beans[i];
+        b.y += b.speed * dt;
+        b.angle += b.spin * dt;
+
+        const hitCup =
+          b.x + b.radius > cup.x &&
+          b.x - b.radius < cup.x + cup.width &&
+          b.y + b.radius > cup.y &&
+          b.y - b.radius < cup.y + cup.height;
+
+        if (hitCup) {
+          if (b.burnt) {
+            lives -= 1;
+            triggerHaptic([30, 30, 30]);
+            addPopup(b.x, cup.y - 10, '-1 ❤️', '#dc2626');
+          } else {
+            score += 1;
+            triggerHaptic(12);
+            addPopup(b.x, cup.y - 10, '+1', '#15803d');
+          }
+          beans.splice(i, 1);
+          updateHud();
+          if (lives <= 0) {
+            endGame();
+            return;
+          }
+          continue;
+        }
+
+        if (b.y - b.radius > canvas.height) {
+          if (!b.burnt) {
+            lives -= 1;
+            triggerHaptic([25, 30]);
+            addPopup(b.x, canvas.height - 24, 'Missed!', '#b45309');
+            updateHud();
+            if (lives <= 0) {
+              endGame();
+              return;
+            }
+          }
+          beans.splice(i, 1);
+        }
+      }
+    }
+
+    function drawBean(b) {
+      ctx.save();
+      ctx.translate(b.x, b.y);
+      ctx.rotate(b.angle);
+
+      // Drop shadow
+      ctx.fillStyle = 'rgba(36, 22, 14, 0.14)';
+      ctx.beginPath();
+      ctx.ellipse(2, 4, b.radius * 0.85, b.radius * 1.15, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 3D radial gradient bean body
+      const grad = ctx.createRadialGradient(-4, -5, 2, 0, 0, b.radius * 1.2);
+      if (b.burnt) {
+        grad.addColorStop(0, '#57534e');
+        grad.addColorStop(1, '#1c1917');
+      } else {
+        grad.addColorStop(0, '#a1704c');
+        grad.addColorStop(0.65, '#6f4e37');
+        grad.addColorStop(1, '#3b2417');
+      }
+
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, b.radius * 0.85, b.radius * 1.15, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Crease
+      ctx.strokeStyle = b.burnt ? '#ef4444' : '#24160e';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(-1, -b.radius * 0.78);
+      ctx.quadraticCurveTo(4, 0, -1, b.radius * 0.78);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    function drawCup() {
+      // Counter shadow
+      ctx.fillStyle = 'rgba(36, 22, 14, 0.18)';
+      ctx.beginPath();
+      ctx.ellipse(cup.x + cup.width / 2, cup.y + cup.height + 5, cup.width * 0.46, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Handle
+      ctx.strokeStyle = '#3b2417';
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.arc(cup.x + cup.width + 2, cup.y + cup.height / 2, 11, -Math.PI / 2, Math.PI / 2);
+      ctx.stroke();
+
+      // 3D shaded cup body (standard path for universal browser compatibility)
+      const grad = ctx.createLinearGradient(cup.x, cup.y, cup.x + cup.width, cup.y);
+      grad.addColorStop(0, '#4f3322');
+      grad.addColorStop(0.35, '#2b1a10');
+      grad.addColorStop(1, '#1e120b');
+
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(cup.x, cup.y);
+      ctx.lineTo(cup.x + cup.width, cup.y);
+      ctx.lineTo(cup.x + cup.width - 6, cup.y + cup.height - 10);
+      ctx.quadraticCurveTo(cup.x + cup.width / 2, cup.y + cup.height + 6, cup.x + 6, cup.y + cup.height - 10);
+      ctx.closePath();
+      ctx.fill();
+
+      // Gold rim
+      const rimGrad = ctx.createLinearGradient(cup.x, cup.y, cup.x + cup.width, cup.y);
+      rimGrad.addColorStop(0, '#f2c96d');
+      rimGrad.addColorStop(0.5, '#d4a13e');
+      rimGrad.addColorStop(1, '#a6761f');
+      ctx.fillStyle = rimGrad;
+      ctx.fillRect(cup.x - 2, cup.y, cup.width + 4, 7);
+    }
+
+    function drawPopups() {
+      popups.forEach((p) => {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, p.life / 0.7);
+        ctx.font = 'bold 16px system-ui, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = p.color;
+        ctx.fillText(p.text, p.x, p.y);
+        ctx.restore();
+      });
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      beans.forEach(drawBean);
+      drawCup();
+      drawPopups();
+    }
+
+    function gameLoop(now) {
+      if (!running) return;
+      const dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+      update(dt);
+      if (running) {
+        draw();
+        requestAnimationFrame(gameLoop);
+      }
+    }
+
+    draw();
+  </script>
+</body>
+</html>
